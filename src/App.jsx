@@ -19,7 +19,7 @@ function App() {
           <span className=" text-gray-300/90">
             "Front-end developer and avid reader."
           </span>
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col items-center justify-center gap-4">
             <SocialButton name="Github" />
             <SocialButton name="Frontend Mentor" />
             <SocialButton name="Linkedin" />
